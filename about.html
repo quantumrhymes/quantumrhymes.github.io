@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+    <link rel="stylesheet" href="styles.css">  
+<style>
+  p {
+  margin-right: 50px;
+  margin-left: 50px;
+}
+h1 {
+  margin-right: 50px;
+  margin-left: 50px;
+}
+  .navbar {
+  overflow: hidden;
+  background-color: #333;
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: green;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="about.html">About</a>
+      <a href="#">Link 2</a>
+      <a href="#">Link 3</a>
+    </div>
+  </div> 
+  <a href="about.html">About</a>
+</div>
+  
+<p>  <h1>About</h1></p>
+<p><a href="https://www.nist.gov/people/paulina-kuo">Paulina Kuo</a> is a physicist at the National Institute of Standards and Technology 
+    (<a href="https://www.nist.gov">NIST</a>). Her research interests are in quantum networking, integrated photonics and quantum metrology.</p>
+   
+<p>Quantum rhymes and quantum nursery rhymes came about as part of the <a href="https://cleoconference.org/">CLEO</a> Science Slam, where 
+  the challenge was posed to present and explain elements of one's research in an accessible, engaging and fun way. When faced with this challenge,
+  the quantum nursery rhymes were born.</p>
+
+ <p>Contact information can be found <a href="https://www.nist.gov/people/paulina-kuo">here</a>.</p>
+  
+ </body>
+</html>
