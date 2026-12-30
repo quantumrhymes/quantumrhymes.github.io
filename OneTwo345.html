@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One, Two, Three, Four, Five, ...</title>
+    <link rel="stylesheet" href="styles.css">  
+<style>
+  p {
+  margin-right: 30px;
+  margin-left: 30px;
+}
+h1 {
+  margin-right: 30px;
+  margin-left: 30px;
+}
+h3 {
+  margin-right: 30px;
+  margin-left: 30px;
+}
+  .navbar {
+  overflow: hidden;
+  background-color: #333;
+}
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: green;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+footer {
+      text-align: center;
+    padding: 5px;
+    background-color: black;
+    color: white;
+    }
+footer a,
+footer a:visited {
+  color: lightgreen; /* Replace with your desired color */
+}
+footer a:hover,
+footer a:active {
+  color: #ffcc00; /* Replace with your desired hover color */
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn">Rhymes 
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="NISTsong.html">NIST Song</a>
+      <a href="photonsmarching.html">The Photons Go Marching...</a>
+ <!--     <a href="#">Link 3</a> -->
+    </div>
+  </div> 
+  <a href="about.html">About</a>
+</div>
+  
+<h1>One, Two, Three, Four, Five...</h1>
+<p style="margin-left: 60px">
+One, two, three, four, five,<br>
+I watched the photons arrive.<br>
+Six, seven, eight, nine, ten,<br>
+I repeated it again.<br>
+</p>
+
+<p style="margin-left: 60px">
+Why did you count it so?<br>
+Cuz the signal was too low.<br>
+How long did you count it for?<br>
+Enough to get good SNR.<br>
+</p>
+
+<p style="margin-left: 60px">
+What is that I'd like to know?<br>
+Signal-to-noise ratio.<br>
+To learn more about metrics,<br>
+Come and work with us at NIST.<br>
+</p>
+
+<!--<h1>Notes</h1> -->
+<h3 id="note">Notes</h3>
+<p>The classic version of this nursery rhyme is 
+  <a href="https://en.wikipedia.org/wiki/One,_Two,_Three,_Four,_Five">1, 2, 3, 4, 5, once I caught a fish alive</a> .</p>
+
+
+<br><br>
+
+   <footer>
+
+<small>
+<a href="https://www.quantumrhymes.org">Quantum Rhymes</a> © 2026 by <a href="about.html">Paulina Kuo</a>
+  is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>
+  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  </small>
+  </footer>
+ </body>
+</html>
