@@ -132,8 +132,25 @@ To learn more about metrics,<br>
 Come and work with us at NIST.<br>
 </p>
 
-<!--<h1>Notes</h1> -->
-<h3 id="note">Notes</h3>
+<h1>Discussion</h1> 
+<p>In many quantum experiments, the task is to count events, like photon arrivals or coincidences between photon arrivals.
+An example of coincidences would be that in a two-photon source, the two photons are emitted together and we would expect
+to see a coincidence peak when examining the arrival times of the photons coming from this source. How clearly you can distinguish the effect
+(like the coincidence peak) depends on the signal-to-noise ratio (or SNR) in your data.</p>
+
+<p>Individual photons are notoriously difficult to detect. Modern single-photon detectors has made this much easier, but
+even these detectors suffer from dark counts. Dark counts are clicks on the detector that don't come from a photon the experiment.
+Dark counts are noise (that is, undesired counts) and noise can cover up detector clicks from photons that
+you are interested in (like from the two-photon source). You can try  to reduce the noise in the experiment,
+but there will always be some amount of noise that can not be eliminated.</p>
+
+<p>Given noise, how do you detect a faint signal? You repeat the experiment and take more data. It is this process that is described
+in the rhyme. The experimenter is counting photons, perhaps looking for a photon coincidence peak. The signal is weak so they 
+need to count photons long enough to pick the signal out of the noise and get good SNR. Since the noise is random, but the
+signal is not, after waiting and accumulating more data, the signal-to-noise ratio should be improved.</p>
+  
+<h1>About the Rhyme</h1>
+<!--<h3 id="note">Notes</h3>-->
 <p>The classic version of this nursery rhyme is 
   <a href="https://en.wikipedia.org/wiki/One,_Two,_Three,_Four,_Five">1, 2, 3, 4, 5, Once I caught a fish alive</a>.</p>
   
